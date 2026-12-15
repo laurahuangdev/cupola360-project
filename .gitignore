@@ -1,0 +1,8 @@
+.venv/
+.venv*/
+__pycache__/
+config.json
+models/*.onnx
+data/face_db.json
+data/php_events.jsonl
+data/challenge_*.png
